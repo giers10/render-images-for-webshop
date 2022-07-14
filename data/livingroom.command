@@ -1,0 +1,1 @@
+blender -b "/Users/giers/Documents/Processing 3/render_picture_for_webshop/data/HEADLESS_LIVINGROOM.blend" --python "/Users/giers/Documents/Processing 3/render_picture_for_webshop/data/render.py" -- 41 80 "/Users/giers/Documents/Glitch Art/Veräusserte Drucke/8942832.png"  "/Users/giers/Documents/Processing 3/render_picture_for_webshop/data/12.7.2022 11-9-0/livingroom.png"
